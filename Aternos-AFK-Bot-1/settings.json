@@ -13,9 +13,9 @@
   
   "position": {
     "enabled": false,
-    "x": 1329.724,
-    "y": -60,
-    "z": 830
+    "x": 0,
+    "y": 0,
+    "z": 0
   },
 
   "utils": {
@@ -32,12 +32,12 @@
     "chat-messages": {
       "enabled": true,
       "repeat": true,
-      "repeat-delay": 120,
+      "repeat-delay": 250,
 
       "messages": [
-        ".",
-        ".",
-        "."
+        "Hello! Survivors",
+        "Subscibe To NXTDON :>!",
+        "I Like to Play Minecraft!"
       ]
     },
 
